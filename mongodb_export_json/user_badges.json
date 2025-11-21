@@ -1,0 +1,21 @@
+[
+  {
+    "_id": {
+      "$oid": "68d10bb7c892f1bb19131ad1"
+    },
+    "user_name": "Marie Abdou",
+    "badges": [
+      "first-word",
+      "ylang-ylang-master",
+      "perfect-score",
+      "game-master",
+      "invalid_badge"
+    ],
+    "created_at": {
+      "$date": "2025-09-22T08:41:27.240Z"
+    },
+    "updated_at": {
+      "$date": "2025-09-22T08:41:27.487Z"
+    }
+  }
+]

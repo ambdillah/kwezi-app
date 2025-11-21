@@ -1,0 +1,276 @@
+[
+  {
+    "_id": {
+      "$oid": "68dce7d875d955fb0f42a2c2"
+    },
+    "user_id": "test123",
+    "email": null,
+    "is_premium": true,
+    "premium_expires_at": {
+      "$date": "2025-10-31T08:36:01.210Z"
+    },
+    "subscription_type": "monthly",
+    "created_at": {
+      "$date": "2025-10-01T08:35:36.509Z"
+    },
+    "last_login": {
+      "$date": "2025-10-01T08:36:01.210Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68ee46ca022f3d1ee39b6bd5"
+    },
+    "user_id": "user_1760446154662_gh6zoayz1",
+    "email": null,
+    "is_premium": true,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-14T12:49:14.679Z"
+    },
+    "last_login": {
+      "$date": "2025-10-14T12:49:14.679Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null,
+    "premium_since": {
+      "$date": "2025-10-14T14:18:22.486Z"
+    },
+    "stripe_customer_id": "cus_TEc6EHkLf8Umzp",
+    "stripe_subscription_id": "sub_1SI8tJBY0aCi63xyajpOsgdZ",
+    "updated_at": {
+      "$date": "2025-10-14T14:18:22.486Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ee46cf022f3d1ee39b6bd6"
+    },
+    "user_id": "user_1760446159741_9hw81h8kz",
+    "email": null,
+    "is_premium": true,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-14T12:49:19.761Z"
+    },
+    "last_login": {
+      "$date": "2025-10-14T12:49:19.761Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null,
+    "premium_since": {
+      "$date": "2025-10-14T14:18:22.485Z"
+    },
+    "stripe_customer_id": "cus_TEc6EHkLf8Umzp",
+    "stripe_subscription_id": "sub_1SI8tJBY0aCi63xyajpOsgdZ",
+    "updated_at": {
+      "$date": "2025-10-14T14:18:22.485Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ee472f022f3d1ee39b6bd7"
+    },
+    "user_id": "user_1760446255561_rn4y09f1t",
+    "email": null,
+    "is_premium": true,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-14T12:50:55.572Z"
+    },
+    "last_login": {
+      "$date": "2025-10-14T12:50:55.572Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null,
+    "premium_since": {
+      "$date": "2025-10-14T14:18:22.485Z"
+    },
+    "stripe_customer_id": "cus_TEc6EHkLf8Umzp",
+    "stripe_subscription_id": "sub_1SI8tJBY0aCi63xyajpOsgdZ",
+    "updated_at": {
+      "$date": "2025-10-14T14:18:22.485Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ee4755022f3d1ee39b6bd8"
+    },
+    "user_id": "user_1760446293065_6dyxklpfm",
+    "email": null,
+    "is_premium": true,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-14T12:51:33.072Z"
+    },
+    "last_login": {
+      "$date": "2025-10-14T12:51:33.072Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null,
+    "premium_since": {
+      "$date": "2025-10-14T14:18:22.481Z"
+    },
+    "stripe_customer_id": "cus_TEc6EHkLf8Umzp",
+    "stripe_subscription_id": "sub_1SI8tJBY0aCi63xyajpOsgdZ",
+    "updated_at": {
+      "$date": "2025-10-14T14:18:22.481Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ee5ade4686b468f8dc4927"
+    },
+    "user_id": "user_1760450747523_rynfqlzma",
+    "created_at": {
+      "$date": "2025-10-14T14:14:54.043Z"
+    },
+    "is_premium": true,
+    "premium_since": {
+      "$date": "2025-10-14T14:14:54.043Z"
+    },
+    "stripe_customer_id": "cus_TEc6EHkLf8Umzp",
+    "stripe_subscription_id": "sub_1SI8tJBY0aCi63xyajpOsgdZ",
+    "total_score": 0,
+    "updated_at": {
+      "$date": "2025-10-14T14:14:54.043Z"
+    },
+    "words_learned": 0
+  },
+  {
+    "_id": {
+      "$oid": "68f9dc7545c7d7924239c991"
+    },
+    "user_id": "user_1761199641576_bn4d50ilz",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T07:42:45.453Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T07:42:45.453Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68f9f1da479332a7b90ea005"
+    },
+    "user_id": "user_1761210842636_irtb4ae0p",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T09:14:02.813Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T09:14:02.813Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68f9f50b479332a7b90ea006"
+    },
+    "user_id": "user_1761211659215_lbzm1p2c6",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T09:27:39.228Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T09:27:39.228Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68f9f525479332a7b90ea007"
+    },
+    "user_id": "user_1761211685679_ns32t3z8w",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T09:28:05.688Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T09:28:05.688Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68f9f5fb479332a7b90ea008"
+    },
+    "user_id": "user_1761211899759_hyrqfuzyp",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T09:31:39.771Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T09:31:39.771Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  },
+  {
+    "_id": {
+      "$oid": "68f9f650479332a7b90ea009"
+    },
+    "user_id": "user_1761211984055_xpnyffwja",
+    "email": null,
+    "is_premium": false,
+    "premium_expires_at": null,
+    "subscription_type": null,
+    "created_at": {
+      "$date": "2025-10-23T09:33:04.066Z"
+    },
+    "last_login": {
+      "$date": "2025-10-23T09:33:04.066Z"
+    },
+    "words_learned": 0,
+    "total_score": 0,
+    "streak_days": 0,
+    "last_activity_date": null
+  }
+]

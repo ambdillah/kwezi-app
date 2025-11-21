@@ -1,0 +1,218 @@
+[
+  {
+    "_id": {
+      "$oid": "68d10bb6c892f1bb19131aca"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb6c892f1bb19131acb"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb7c892f1bb19131f48"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb7c892f1bb19131f49"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb19132119"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb1913211a"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb191322ea"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb191322eb"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb191324bb"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "68d10bb8c892f1bb191324bc"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "690dc9cb1716ca1b958c7dfc"
+    },
+    "type": "match_word_image",
+    "content": {
+      "word": "Chat",
+      "options": [
+        "Chat",
+        "Chien",
+        "Oiseau",
+        "Poisson"
+      ],
+      "correct": "Chat"
+    },
+    "difficulty": 1,
+    "points": 10
+  },
+  {
+    "_id": {
+      "$oid": "690dc9cb1716ca1b958c7dfd"
+    },
+    "type": "quiz",
+    "content": {
+      "question": "Comment dit-on 'Bonjour' en shimaoré ?",
+      "options": [
+        "Kwezi",
+        "Twana",
+        "Marahaba",
+        "Jéjé"
+      ],
+      "correct": "Kwezi"
+    },
+    "difficulty": 1,
+    "points": 10
+  }
+]
