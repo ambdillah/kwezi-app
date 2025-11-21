@@ -11,7 +11,7 @@ import time
 from typing import Dict, List, Optional
 
 # Configuration - Updated for migration testing
-BACKEND_URL = "https://langapp-debug.preview.emergentagent.com"
+BACKEND_URL = "https://kwezi-edu-1.preview.emergentagent.com"
 API_URL = f"{BACKEND_URL}/api"
 TIMEOUT = 10
 

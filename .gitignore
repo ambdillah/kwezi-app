@@ -839,3 +839,11 @@ backend/kwezi-frontend-code-v2.tar.gz
 *.env
 *.env.*
 kwezi-clean/backend/kwezi-frontend-code-v2.tar.gz
+-e 
+# Environment files
+*.env
+*.env.*
+-e 
+# Environment files
+*.env
+*.env.*

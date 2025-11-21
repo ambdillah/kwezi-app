@@ -21,7 +21,7 @@ from typing import Dict, List, Any
 import os
 
 # Configuration
-BACKEND_URL = "https://langapp-debug.preview.emergentagent.com"
+BACKEND_URL = "https://kwezi-edu-1.preview.emergentagent.com"
 API_BASE = f"{BACKEND_URL}/api"
 
 class DatabaseTestSuite:

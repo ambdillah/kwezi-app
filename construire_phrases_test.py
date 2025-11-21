@@ -10,7 +10,7 @@ import sys
 from typing import List, Dict, Any
 
 # Configuration
-BASE_URL = "https://langapp-debug.preview.emergentagent.com"
+BASE_URL = "https://kwezi-edu-1.preview.emergentagent.com"
 API_BASE = f"{BASE_URL}/api"
 
 class TestResults:

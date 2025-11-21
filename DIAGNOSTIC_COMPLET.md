@@ -26,7 +26,7 @@
 ```bash
 # frontend/.env
 EXPO_PUBLIC_BACKEND_URL=https://kwezi-backend.onrender.com
-# ✅ Avant: https://langapp-debug.preview.emergentagent.com
+# ✅ Avant: https://kwezi-edu-1.preview.emergentagent.com
 ```
 **Test**: 
 ```bash

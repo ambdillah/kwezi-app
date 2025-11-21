@@ -123,7 +123,7 @@
 
 **Backend URL** (déjà configuré) :
 ```
-EXPO_PUBLIC_BACKEND_URL=https://langapp-debug.preview.emergentagent.com
+EXPO_PUBLIC_BACKEND_URL=https://kwezi-edu-1.preview.emergentagent.com
 ```
 
 ---
