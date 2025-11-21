@@ -1,8 +1,33 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { UserProvider } from '../contexts/UserContext';
+import { useEffect } from 'react';
+import { Platform, LogBox } from 'react-native';
 
 export default function RootLayout() {
+  useEffect(() => {
+    // Masquer les avertissements spécifiques de react-native-web sur le web
+    if (Platform.OS === 'web') {
+      const originalError = console.error;
+      console.error = (...args) => {
+        // Filtrer l'erreur "Unknown event handler property 'onStartShouldSetResponder'"
+        if (
+          typeof args[0] === 'string' &&
+          args[0].includes('onStartShouldSetResponder')
+        ) {
+          return;
+        }
+        originalError(...args);
+      };
+    }
+
+    // Ignorer l'avertissement dans LogBox
+    LogBox.ignoreLogs([
+      'Unknown event handler property',
+      'onStartShouldSetResponder',
+    ]);
+  }, []);
+
   return (
     <UserProvider>
       <StatusBar style="dark" />
